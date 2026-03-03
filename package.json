@@ -1,0 +1,16 @@
+{
+  "name": "claudev1",
+  "version": "1.0.0",
+  "description": "Claudev1 project",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src/"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0"
+  }
+}
